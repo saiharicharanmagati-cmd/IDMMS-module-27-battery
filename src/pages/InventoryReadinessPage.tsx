@@ -31,7 +31,7 @@ export const InventoryReadinessPage: React.FC = () => {
           <button
             onClick={() =>
               exportToCsv(
-                'astramile_inventory_readiness',
+                'IDMMS_inventory_readiness',
                 evaluated.map(({ battery: b, eval: ev }) => ({
                   BatteryID: b.id,
                   Category: ev.category,

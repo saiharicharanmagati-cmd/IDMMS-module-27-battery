@@ -35,7 +35,7 @@ export const BatteryRegistrationPage: React.FC = () => {
   const [ratedVoltage, setRatedVoltage] = useState(45.6);
   const [maxRatedVoltage, setMaxRatedVoltage] = useState(52.2);
   const [nominalCapacityMah, setNominalCapacityMah] = useState(16000);
-  const [ownerOrganization, setOwnerOrganization] = useState('ASTRAMILE Ops');
+  const [ownerOrganization, setOwnerOrganization] = useState('IDMMS Ops');
   const [department, setDepartment] = useState('Heavy Lift Division');
   const [compatibleEquipmentRef, setCompatibleEquipmentRef] = useState(compatibilityProfiles[0]?.compatibleEquipment || 'ASTRA-X8 Heavy Lift');
   const [compatibleChargerRef, setCompatibleChargerRef] = useState(compatibilityProfiles[0]?.compatibleCharger || 'CHG-SMART-3000W');

@@ -39,7 +39,7 @@ export const ChargingHistoryPage: React.FC = () => {
           <button
             onClick={() =>
               exportToCsv(
-                'astramile_charging_history',
+                'IDMMS_charging_history',
                 filtered.map((r) => ({ ...r }))
               )
             }

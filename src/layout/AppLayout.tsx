@@ -97,7 +97,7 @@ export const AppLayout: React.FC<{ children: React.ReactNode }> = ({ children })
           </div>
           <div className="min-w-0">
             <div className="flex items-center gap-1.5">
-              <span className="font-bold tracking-wider text-white text-sm">ASTRAMILE</span>
+              <span className="font-bold tracking-wider text-white text-sm">IDMMS</span>
             </div>
             <p className="text-[11px] font-medium text-blue-300/90 truncate">Module 27 · Battery &amp; Charging</p>
           </div>

@@ -157,7 +157,7 @@ interface AppContextType {
   resetDemoData: () => void;
 }
 
-const STORAGE_KEY = 'astramile_m27_state_v1';
+const STORAGE_KEY = 'IDMMS_m27_state_v1';
 
 const AppContext = createContext<AppContextType | null>(null);
 

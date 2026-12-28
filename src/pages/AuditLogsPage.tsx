@@ -27,7 +27,7 @@ export const AuditLogsPage: React.FC = () => {
         subtitle="Complete tamper-evident history of battery registrations, custody moves, charging events, quarantine actions, and RBAC changes."
         actions={
           <button
-            onClick={() => exportToCsv('astramile_audit_logs', filtered.map((a) => ({ ...a })))}
+            onClick={() => exportToCsv('IDMMS_audit_logs', filtered.map((a) => ({ ...a })))}
             className={btnSecondary}
           >
             <Download className="h-4 w-4" /> Export Audit CSV

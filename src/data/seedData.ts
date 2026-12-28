@@ -31,7 +31,7 @@ export const ROLE_PERMISSIONS: Record<UserRole, string[]> = {
 };
 
 export const INITIAL_SETTINGS: OrganizationSettings = {
-  organizationName: 'ASTRAMILE Aerospace Operations',
+  organizationName: 'IDMMS Aerospace Operations',
   sites: [
     { id: 'SITE-BLR-01', name: 'Bengaluru Flight Test Hub', location: 'Hangar A & B, Bengaluru', status: 'Active' },
     { id: 'SITE-HYD-02', name: 'Hyderabad Logistics Depot', location: 'Bay Complex 3, Hyderabad', status: 'Active' },
@@ -42,7 +42,7 @@ export const INITIAL_SETTINGS: OrganizationSettings = {
   retentionDays: 1825,
   emailNotifications: true,
   apiBaseUrl: '/api/v1/batteries',
-  mqttBroker: 'mqtts://telemetry.astramile.internal:8883',
+  mqttBroker: 'mqtts://telemetry.IDMMS.internal:8883',
 };
 
 export const INITIAL_CHEMISTRY_PROFILES: ChemistryProfile[] = [
@@ -67,7 +67,7 @@ export const INITIAL_CHEMISTRY_PROFILES: ChemistryProfile[] = [
     maxChargeTempC: 45,
     maxDischargeTempC: 58,
     cycleMethod: 'BMS Coulomb-Counted Full Equivalent Cycle',
-    policySource: 'ASTRAMILE Spec AM-BAT-204',
+    policySource: 'IDMMS Spec AM-BAT-204',
     approvedBy: 'Hardware Engineer',
   },
   {
@@ -156,14 +156,14 @@ export const INITIAL_COMPATIBILITY: CompatibilityProfile[] = [
 ];
 
 export const INITIAL_USERS: UserAccount[] = [
-  { id: 'USR-001', username: 'admin', name: 'Arjun Nair', email: 'arjun.nair@astramile.aero', role: 'Administrator', siteScope: ['ALL'], status: 'Active', mfaEnabled: true, lastLogin: '2026-12-23T09:42:00Z' },
-  { id: 'USR-002', username: 'inv.officer', name: 'Priya Menon', email: 'priya.menon@astramile.aero', role: 'Battery Inventory Officer', siteScope: ['SITE-BLR-01', 'SITE-HYD-02'], status: 'Active', mfaEnabled: false, lastLogin: '2026-12-23T08:15:00Z' },
-  { id: 'USR-003', username: 'tech.karthik', name: 'Karthik Sharma', email: 'karthik.sharma@astramile.aero', role: 'Battery Technician', siteScope: ['SITE-BLR-01'], status: 'Active', mfaEnabled: true, lastLogin: '2026-12-23T07:50:00Z' },
-  { id: 'USR-004', username: 'chg.operator', name: 'Ananya Verma', email: 'ananya.verma@astramile.aero', role: 'Charging Station Operator', siteScope: ['SITE-BLR-01'], status: 'Active', mfaEnabled: false, lastLogin: '2026-12-23T09:10:00Z' },
-  { id: 'USR-005', username: 'hw.vikram', name: 'Vikram Rao', email: 'vikram.rao@astramile.aero', role: 'Hardware Engineer', siteScope: ['ALL'], status: 'Active', mfaEnabled: true, lastLogin: '2026-12-22T18:30:00Z' },
-  { id: 'USR-006', username: 'maint.auth', name: 'Dr. Meera Iyer', email: 'meera.iyer@astramile.aero', role: 'Maintenance Authority', siteScope: ['ALL'], status: 'Active', mfaEnabled: true, lastLogin: '2026-12-23T09:05:00Z' },
-  { id: 'USR-007', username: 'fleet.mgr', name: 'Rohan Desai', email: 'rohan.desai@astramile.aero', role: 'Fleet Manager', siteScope: ['ALL'], status: 'Active', mfaEnabled: false, lastLogin: '2026-12-23T08:40:00Z' },
-  { id: 'USR-008', username: 'auditor', name: 'Kavita Kulkarni', email: 'kavita.kulkarni@astramile.aero', role: 'Auditor', siteScope: ['ALL'], status: 'Active', mfaEnabled: true, lastLogin: '2026-12-22T16:12:00Z' },
+  { id: 'USR-001', username: 'admin', name: 'Arjun Nair', email: 'arjun.nair@IDMMS.aero', role: 'Administrator', siteScope: ['ALL'], status: 'Active', mfaEnabled: true, lastLogin: '2026-12-23T09:42:00Z' },
+  { id: 'USR-002', username: 'inv.officer', name: 'Priya Menon', email: 'priya.menon@IDMMS.aero', role: 'Battery Inventory Officer', siteScope: ['SITE-BLR-01', 'SITE-HYD-02'], status: 'Active', mfaEnabled: false, lastLogin: '2026-12-23T08:15:00Z' },
+  { id: 'USR-003', username: 'tech.karthik', name: 'Karthik Sharma', email: 'karthik.sharma@IDMMS.aero', role: 'Battery Technician', siteScope: ['SITE-BLR-01'], status: 'Active', mfaEnabled: true, lastLogin: '2026-12-23T07:50:00Z' },
+  { id: 'USR-004', username: 'chg.operator', name: 'Ananya Verma', email: 'ananya.verma@IDMMS.aero', role: 'Charging Station Operator', siteScope: ['SITE-BLR-01'], status: 'Active', mfaEnabled: false, lastLogin: '2026-12-23T09:10:00Z' },
+  { id: 'USR-005', username: 'hw.vikram', name: 'Vikram Rao', email: 'vikram.rao@IDMMS.aero', role: 'Hardware Engineer', siteScope: ['ALL'], status: 'Active', mfaEnabled: true, lastLogin: '2026-12-22T18:30:00Z' },
+  { id: 'USR-006', username: 'maint.auth', name: 'Dr. Meera Iyer', email: 'meera.iyer@IDMMS.aero', role: 'Maintenance Authority', siteScope: ['ALL'], status: 'Active', mfaEnabled: true, lastLogin: '2026-12-23T09:05:00Z' },
+  { id: 'USR-007', username: 'fleet.mgr', name: 'Rohan Desai', email: 'rohan.desai@IDMMS.aero', role: 'Fleet Manager', siteScope: ['ALL'], status: 'Active', mfaEnabled: false, lastLogin: '2026-12-23T08:40:00Z' },
+  { id: 'USR-008', username: 'auditor', name: 'Kavita Kulkarni', email: 'kavita.kulkarni@IDMMS.aero', role: 'Auditor', siteScope: ['ALL'], status: 'Active', mfaEnabled: true, lastLogin: '2026-12-22T16:12:00Z' },
 ];
 
 export const INITIAL_LOGIN_HISTORY: LoginHistoryEntry[] = [
@@ -187,7 +187,7 @@ export const INITIAL_BATTERIES: BatteryPack[] = [
     ratedVoltage: 45.6,
     maxRatedVoltage: 52.2,
     nominalCapacityMah: 16000,
-    ownerOrganization: 'ASTRAMILE Ops',
+    ownerOrganization: 'IDMMS Ops',
     department: 'Heavy Lift Division',
     compatibleEquipmentRef: 'ASTRA-X8 Heavy Lift',
     compatibleChargerRef: 'CHG-SMART-3000W',
@@ -232,7 +232,7 @@ export const INITIAL_BATTERIES: BatteryPack[] = [
     ratedVoltage: 45.6,
     maxRatedVoltage: 52.2,
     nominalCapacityMah: 16000,
-    ownerOrganization: 'ASTRAMILE Ops',
+    ownerOrganization: 'IDMMS Ops',
     department: 'Heavy Lift Division',
     compatibleEquipmentRef: 'ASTRA-X8 Heavy Lift',
     compatibleChargerRef: 'CHG-SMART-3000W',
@@ -277,7 +277,7 @@ export const INITIAL_BATTERIES: BatteryPack[] = [
     ratedVoltage: 22.2,
     maxRatedVoltage: 25.2,
     nominalCapacityMah: 22000,
-    ownerOrganization: 'ASTRAMILE Ops',
+    ownerOrganization: 'IDMMS Ops',
     department: 'Aerial Survey',
     compatibleEquipmentRef: 'ASTRA-M6 Survey',
     compatibleChargerRef: 'CHG-DUAL-1500W',
@@ -323,7 +323,7 @@ export const INITIAL_BATTERIES: BatteryPack[] = [
     ratedVoltage: 21.6,
     maxRatedVoltage: 25.2,
     nominalCapacityMah: 18000,
-    ownerOrganization: 'ASTRAMILE Ops',
+    ownerOrganization: 'IDMMS Ops',
     department: 'VTOL Long Range',
     compatibleEquipmentRef: 'ASTRA-V4 VTOL',
     compatibleChargerRef: 'CHG-DUAL-1500W',
@@ -368,7 +368,7 @@ export const INITIAL_BATTERIES: BatteryPack[] = [
     ratedVoltage: 22.2,
     maxRatedVoltage: 25.2,
     nominalCapacityMah: 22000,
-    ownerOrganization: 'ASTRAMILE Ops',
+    ownerOrganization: 'IDMMS Ops',
     department: 'Aerial Survey',
     compatibleEquipmentRef: 'ASTRA-M6 Survey',
     compatibleChargerRef: 'CHG-DUAL-1500W',
@@ -412,7 +412,7 @@ export const INITIAL_BATTERIES: BatteryPack[] = [
     ratedVoltage: 21.6,
     maxRatedVoltage: 25.2,
     nominalCapacityMah: 18000,
-    ownerOrganization: 'ASTRAMILE Ops',
+    ownerOrganization: 'IDMMS Ops',
     department: 'VTOL Long Range',
     compatibleEquipmentRef: 'ASTRA-V4 VTOL',
     compatibleChargerRef: 'CHG-DUAL-1500W',
@@ -456,7 +456,7 @@ export const INITIAL_BATTERIES: BatteryPack[] = [
     ratedVoltage: 45.6,
     maxRatedVoltage: 52.2,
     nominalCapacityMah: 16000,
-    ownerOrganization: 'ASTRAMILE Ops',
+    ownerOrganization: 'IDMMS Ops',
     department: 'Heavy Lift Division',
     compatibleEquipmentRef: 'ASTRA-X8 Heavy Lift',
     compatibleChargerRef: 'CHG-SMART-3000W',
@@ -500,7 +500,7 @@ export const INITIAL_BATTERIES: BatteryPack[] = [
     ratedVoltage: 25.6,
     maxRatedVoltage: 29.2,
     nominalCapacityMah: 12000,
-    ownerOrganization: 'ASTRAMILE R&D',
+    ownerOrganization: 'IDMMS R&D',
     department: 'Relay Systems',
     compatibleEquipmentRef: 'ASTRA-T2 Relay',
     compatibleChargerRef: 'CHG-LAB-800W',
@@ -543,7 +543,7 @@ export const INITIAL_BATTERIES: BatteryPack[] = [
     ratedVoltage: 22.2,
     maxRatedVoltage: 25.2,
     nominalCapacityMah: 22000,
-    ownerOrganization: 'ASTRAMILE Ops',
+    ownerOrganization: 'IDMMS Ops',
     department: 'Aerial Survey',
     compatibleEquipmentRef: 'ASTRA-M6 Survey',
     compatibleChargerRef: 'CHG-DUAL-1500W',
@@ -587,7 +587,7 @@ export const INITIAL_BATTERIES: BatteryPack[] = [
     ratedVoltage: 45.6,
     maxRatedVoltage: 52.2,
     nominalCapacityMah: 16000,
-    ownerOrganization: 'ASTRAMILE Ops',
+    ownerOrganization: 'IDMMS Ops',
     department: 'Heavy Lift Division',
     compatibleEquipmentRef: 'ASTRA-X8 Heavy Lift',
     compatibleChargerRef: 'CHG-SMART-3000W',

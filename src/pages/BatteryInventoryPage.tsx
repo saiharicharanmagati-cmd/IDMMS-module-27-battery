@@ -88,7 +88,7 @@ export const BatteryInventoryPage: React.FC = () => {
 
   const handleExport = () => {
     exportToCsv(
-      'astramile_battery_inventory',
+      'IDMMS_battery_inventory',
       filtered.map((b) => ({
         BatteryPackID: b.id,
         SerialNumber: b.serialNumber,

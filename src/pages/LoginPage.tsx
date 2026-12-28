@@ -7,7 +7,7 @@ export const LoginPage: React.FC = () => {
   const { login, users } = useApp();
   const [mode, setMode] = useState<'login' | 'forgot' | 'reset'>('login');
   const [identifier, setIdentifier] = useState('admin');
-  const [password, setPassword] = useState('astramile2026');
+  const [password, setPassword] = useState('IDMMS2026');
   const [mfaCode, setMfaCode] = useState('');
   const [error, setError] = useState('');
   const [notice, setNotice] = useState('');
@@ -28,7 +28,7 @@ export const LoginPage: React.FC = () => {
             <BatteryCharging className="h-6 w-6" />
           </div>
           <div>
-            <h1 className="text-lg font-bold tracking-wider">ASTRAMILE</h1>
+            <h1 className="text-lg font-bold tracking-wider">IDMMS</h1>
             <p className="text-xs text-blue-300 font-medium">Module 27 · Lifecycle Management System</p>
           </div>
         </div>
@@ -73,7 +73,7 @@ export const LoginPage: React.FC = () => {
             <>
               <div className="mb-6">
                 <h3 className="text-xl font-bold text-slate-900">Sign in to Module 27</h3>
-                <p className="mt-1 text-sm text-slate-500">Authenticate with your ASTRAMILE username or email.</p>
+                <p className="mt-1 text-sm text-slate-500">Authenticate with your IDMMS username or email.</p>
               </div>
 
               {error && (
@@ -89,7 +89,7 @@ export const LoginPage: React.FC = () => {
                     className={inputCls}
                     value={identifier}
                     onChange={(e) => setIdentifier(e.target.value)}
-                    placeholder="admin or user@astramile.aero"
+                    placeholder="admin or user@IDMMS.aero"
                     required
                   />
                 </div>
@@ -144,8 +144,8 @@ export const LoginPage: React.FC = () => {
                       type="button"
                       onClick={() => {
                         setIdentifier(u.username);
-                        setPassword('astramile2026');
-                        login(u.username, 'astramile2026');
+                        setPassword('IDMMS2026');
+                        login(u.username, 'IDMMS2026');
                       }}
                       className="rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1.5 text-left text-[11px] hover:border-blue-300 hover:bg-blue-50 transition-colors cursor-pointer"
                     >
@@ -179,7 +179,7 @@ export const LoginPage: React.FC = () => {
               >
                 <div>
                   <label className={labelCls}>Registered Email</label>
-                  <input type="email" required className={inputCls} placeholder="user@astramile.aero" />
+                  <input type="email" required className={inputCls} placeholder="user@IDMMS.aero" />
                 </div>
                 <button type="submit" className={`${btnPrimary} w-full`}>Send Reset Token</button>
                 <button type="button" onClick={() => setMode('reset')} className="w-full text-center text-xs font-medium text-blue-600 hover:underline">
